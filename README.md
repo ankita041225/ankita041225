@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Ankita Kumari 👋
 
-<!--
-**ankita041225/ankita041225** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**QA Trainee / Manual Testing Aspirant** based in Kolkata, India.
 
-Here are some ideas to get you started:
+MCA graduate (First Division with Distinction) with 3.5 years of experience as an ICT Instructor, now transitioning into software quality assurance. I am currently learning manual testing step by step and applying for entry-level QA opportunities.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+- 🎓 MCA, K. K. University (2024) — First Division with Distinction
+- 💻 Python and Data Structures & Algorithms (Arrays to Graphs, Sorting Algorithms)
+- 🏫 ICT Instructor at EdiQue Solutions (Nov 2022 – Apr 2026)
+- ✅ Bihar STET 2025, Paper 2 Computer Science — Qualified
+- 📍 Kolkata, West Bengal — available to join immediately
+- 🌱 Currently learning: Manual Testing, Test Case Writing, Bug Reporting
+
+## My QA journey
+I am documenting my learning in [qa-testing-journey](https://github.com/ankita041225/qa-testing-journey) — test cases, bug reports and practice work as I learn.
+
+## Reach me
+- 📧 utterstate@gmail.com
